@@ -1,3 +1,5 @@
-func _CrashWith(msg string) interface{} {
+package partial
+
+func _CrashWith[A any](msg string) A {
 	panic(msg)
 }

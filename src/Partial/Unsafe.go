@@ -1,3 +1,5 @@
-func _UnsafePartial(f func(interface{}) interface{}) interface{} {
+package unsafe
+
+func _UnsafePartial[A any](f func(any) A) A {
 	return f(nil)
 }
